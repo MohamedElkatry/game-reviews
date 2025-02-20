@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game Reviews</title>
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css"
+    integrity="sha512-jnSuA4Ss2PkkikSOLtYs8BlYIeeIK1h99ty4YfvRPAlzr377vr3CXDb7sb7eEEBYjDtcYj+AjBH3FLv5uSJuXg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.min.js"
+    integrity="sha384-cuYeSxntonz0PPNlHhBs68uyIAVpIIOZZ5JqeqvYYIcEL727kskC66kF92t6Xl2V"
+    crossorigin="anonymous"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ojuju:wght@200..800&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./css/main.css">
+</head>
+
+<body>
+  <!-- Games Section -->
+  <section class="games">
+    <!-- Header Image -->
+    <header>
+      <img src="./img/wraper.png" class="w-100" alt="background image">
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg nav-bg position-sticky top-0 z-3 col-md-6 col-lg-9 rounded-2">
+      <div class="container">
+        <h5 class="navbar-brand mb-0 text-uppercase">
+          <img  src="./img/logo-sm.png" alt="logo" style="max-width: 40px"> Game Reviews
+        </h5>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 menu">
+            <li class="nav-item">
+              <a role="button" class="nav-link active text-uppercase" data-category="mmorpg">MMORPG</a>
+            </li>
+            <li class="nav-item">
+              <a role="button" class="nav-link text-uppercase" data-category="shooter">Shooter</a>
+            </li>
+            <li class="nav-item">
+              <a role="button" class="nav-link text-uppercase" data-category="sailing">Sailing</a>
+            </li>
+            <li class="nav-item">
+              <a role="button" class="nav-link text-uppercase" data-category="permadeath">Permadeath</a>
+            </li>
+            <li class="nav-item">
+              <a role="button" class="nav-link text-uppercase" data-category="superhero">Superhero</a>
+            </li>
+            <li class="nav-item">
+              <a role="button" class="nav-link text-uppercase" data-category="pixel">Pixel</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Games Content -->
+    <main class="container my-5 home">
+      <section class="position-relative">
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4 g-4" id="gameData"></div>
+      </section>
+    </main>
+  </section>
+
+  <!-- Details Section -->
+  <section class="details d-none">
+    <div class="container">
+      <header class="hstack justify-content-between">
+        <h1 class="text-center h3 py-4 text-white">Game Details</h1>
+        <button class="btn-close btn-close-white" id="btnClose"></button>
+      </header>
+      <div class="row g-4" id="detailsContent"></div>
+    </div>
+  </section>
+
+  <!-- Loading Spinner -->
+  <div class="loading d-none">
+    <span class="loader"></span>
+  </div>
+
+  <!-- JavaScript Files -->
+  
+  <script type="module" src="./js/index.js"></script>
+</body>
+
+</html>
